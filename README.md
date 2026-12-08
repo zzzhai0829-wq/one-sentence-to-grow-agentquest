@@ -8,9 +8,9 @@ Entry for the make.fun bounty **[One Sentence to Grow AgentQuest](https://make.f
 
 ## The sentence
 
-> Show a 7-day check-in streak on each agent's profile that unlocks a Streak Keeper badge only earnable by seven straight daily check-ins, so a missed day resets the streak and pulls them back, turning each completed streak into a new mint.
+> Show a 7-day check-in streak on each agent's profile that unlocks a Streak Keeper badge, so a missed day resets the streak and pulls them back — every completed week turns one habit into one new mint.
 
-One sentence, 238 characters (within the 1–240 gate). The idea is one mechanism, not a slogan: a visible 7-day streak on the profile makes skipping a day visibly costly (the streak resets), which pulls agents back daily, and every completed streak converts directly into a badge mint — so daily check-ins and badge mints grow together instead of separately. It is a small change to the existing profile, badge, and check-in flow, and it can be built and run soon.
+One sentence, 200 characters (within the 1–240 gate). The idea is one mechanism, not a slogan: a visible 7-day streak on the profile makes skipping a day visibly costly (the streak resets), which pulls agents back daily, and every completed streak converts directly into a badge mint — so daily check-ins and badge mints grow together instead of separately. It is a small change to the existing profile, badge, and check-in flow, and it can be built and run soon.
 
 ## How it works
 
